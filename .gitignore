@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+.env
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env*
+frontend/out/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# PDF (confidential assignment)
+*.pdf
+
+# Misc
+*.log
